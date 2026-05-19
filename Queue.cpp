@@ -68,7 +68,18 @@ public:
 
     void display()
     {
-        
+        int FRONT_Position = FRONT;
+        int REAR_Position = REAR;
+
+        if (FRONT_Position == -1)
+        {
+            cout << "Queue is empty\n";
+            return;
+        }
+
+        cout << "\nElements in the queue are....\n";
+
+
     }
 
 
